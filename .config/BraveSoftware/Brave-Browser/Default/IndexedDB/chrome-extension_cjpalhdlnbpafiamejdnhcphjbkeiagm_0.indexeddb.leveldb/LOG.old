@@ -1,0 +1,9 @@
+2026/06/30-21:06:29.786 110b2 Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/chrome-extension_cjpalhdlnbpafiamejdnhcphjbkeiagm_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/30-21:06:29.786 110b2 Recovering log #247
+2026/06/30-21:06:29.797 110b2 Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/chrome-extension_cjpalhdlnbpafiamejdnhcphjbkeiagm_0.indexeddb.leveldb/000247.log 
+2026/06/30-21:06:51.213 110bd Compacting 1@1 + 1@2 files
+2026/06/30-21:06:51.222 110bd Generated table #250@1: 107 keys, 143096 bytes
+2026/06/30-21:06:51.222 110bd Compacted 1@1 + 1@2 files => 143096 bytes
+2026/06/30-21:06:51.226 110bd compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/30-21:06:51.227 110bd Delete type=2 #248
+2026/06/30-21:06:51.227 110bd Delete type=2 #245

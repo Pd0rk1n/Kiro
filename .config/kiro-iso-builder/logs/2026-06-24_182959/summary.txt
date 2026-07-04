@@ -1,0 +1,10 @@
+Timestamp:      2026-06-24 18:29:59
+Result:         FAILED (exit 3)
+Duration:       0m 0s
+Build folder:   /home/pd0rk1n
+nvidia_driver:  open
+kernel:         linux-cachyos
+Host:           Arch Linux
+archiso:        archiso 88-1
+ISO:            (none produced)
+ISO size:       -

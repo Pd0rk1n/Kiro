@@ -1,0 +1,55 @@
+[
+  {
+    "config_version": 2,
+    "id": "0602d7bc-fae4-430c-b0ec-a1a3c9654afc",
+    "archive_prefix": "4420f2-",
+    "repo_id": "ef72db39e7785a7f7dc040c6f8568b59b816f5af47ff518fc9d6571c5a778220",
+    "repo": {
+      "type": "Local",
+      "path": "/mnt/plex/1tb/backup-Kiro-pd0rk1n",
+      "mount_path": "/",
+      "uri": null,
+      "drive_name": null,
+      "mount_name": "1tb",
+      "volume_uuid": null,
+      "volume_uuid_identifier": null,
+      "removable": false,
+      "icon": ". GThemedIcon drive-harddisk drive drive-harddisk-symbolic drive-symbolic",
+      "icon_symbolic": ". GThemedIcon drive-harddisk-symbolic drive-symbolic drive-harddisk drive",
+      "settings": {
+        "command_line_args": null
+      }
+    },
+    "encrypted": false,
+    "encryption_mode": "repokey-blake2",
+    "include": [
+      ""
+    ],
+    "exclude": [
+      "Caches"
+    ],
+    "schedule": {
+      "enabled": false,
+      "settings": {
+        "run_on_battery": false
+      },
+      "frequency": {
+        "Daily": {
+          "preferred_time": "17:00:00"
+        }
+      }
+    },
+    "prune": {
+      "enabled": false,
+      "keep": {
+        "hourly": 48,
+        "daily": 14,
+        "weekly": 4,
+        "monthly": 12,
+        "yearly": 10
+      }
+    },
+    "title": "1tb",
+    "user_scripts": {}
+  }
+]

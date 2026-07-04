@@ -1,0 +1,59 @@
+2026/06/30-21:06:29.359 110b2 Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Local Extension Settings/cjpalhdlnbpafiamejdnhcphjbkeiagm/MANIFEST-000001
+2026/06/30-21:06:29.371 110b2 Recovering log #11398
+2026/06/30-21:06:29.371 110b2 Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Local Extension Settings/cjpalhdlnbpafiamejdnhcphjbkeiagm/011398.log 
+2026/06/30-21:06:35.798 110b2 Level-0 table #11404: started
+2026/06/30-21:06:35.822 110b2 Level-0 table #11404: 4375361 bytes OK
+2026/06/30-21:06:35.827 110b2 Delete type=0 #11398
+2026/06/30-21:06:42.869 110bd Level-0 table #11406: started
+2026/06/30-21:06:42.898 110bd Level-0 table #11406: 4999573 bytes OK
+2026/06/30-21:06:42.904 110bd Delete type=0 #11403
+2026/06/30-21:06:50.143 110b4 Level-0 table #11408: started
+2026/06/30-21:06:50.179 110b4 Level-0 table #11408: 4285984 bytes OK
+2026/06/30-21:06:50.183 110b4 Delete type=0 #11405
+2026/06/30-21:06:58.153 110be Level-0 table #11410: started
+2026/06/30-21:06:58.175 110be Level-0 table #11410: 4466438 bytes OK
+2026/06/30-21:06:58.180 110be Delete type=0 #11407
+2026/06/30-21:06:58.180 110be Compacting 4@0 + 1@1 files
+2026/06/30-21:06:58.196 110be Generated table #11411@0: 6 keys, 2152127 bytes
+2026/06/30-21:06:58.216 110be Generated table #11412@0: 5 keys, 3489079 bytes
+2026/06/30-21:06:58.235 110be Generated table #11413@0: 5 keys, 2688945 bytes
+2026/06/30-21:06:58.251 110be Generated table #11414@0: 6 keys, 2428750 bytes
+2026/06/30-21:06:58.269 110be Generated table #11415@0: 5 keys, 2601350 bytes
+2026/06/30-21:06:58.284 110be Generated table #11416@0: 5 keys, 2137568 bytes
+2026/06/30-21:06:58.289 110be Generated table #11417@0: 2 keys, 242795 bytes
+2026/06/30-21:06:58.304 110be Generated table #11418@0: 11 keys, 2384327 bytes
+2026/06/30-21:06:58.304 110be Compacted 4@0 + 1@1 files => 18124941 bytes
+2026/06/30-21:06:58.308 110be compacted to: files[ 0 8 10 0 0 0 0 ]
+2026/06/30-21:06:58.309 110be Delete type=2 #11404
+2026/06/30-21:06:58.309 110be Delete type=2 #11410
+2026/06/30-21:06:58.309 110be Delete type=2 #11399
+2026/06/30-21:06:58.309 110be Delete type=2 #11408
+2026/06/30-21:06:58.309 110be Delete type=2 #11406
+2026/06/30-21:06:58.311 110be Compacting 1@1 + 1@2 files
+2026/06/30-21:06:58.328 110be Generated table #11419@1: 10 keys, 2386249 bytes
+2026/06/30-21:06:58.328 110be Compacted 1@1 + 1@2 files => 2386249 bytes
+2026/06/30-21:06:58.333 110be compacted to: files[ 0 7 10 0 0 0 0 ]
+2026/06/30-21:06:58.333 110be Delete type=2 #11418
+2026/06/30-21:06:58.333 110be Delete type=2 #11390
+2026/06/30-21:06:58.334 110be Compacting 1@1 + 2@2 files
+2026/06/30-21:06:58.348 110be Generated table #11420@1: 7 keys, 2256951 bytes
+2026/06/30-21:06:58.364 110be Generated table #11421@1: 6 keys, 2438535 bytes
+2026/06/30-21:06:58.364 110be Compacted 1@1 + 2@2 files => 4695486 bytes
+2026/06/30-21:06:58.369 110be compacted to: files[ 0 6 10 0 0 0 0 ]
+2026/06/30-21:06:58.369 110be Delete type=2 #11392
+2026/06/30-21:06:58.369 110be Delete type=2 #11393
+2026/06/30-21:06:58.369 110be Delete type=2 #11411
+2026/06/30-21:06:58.370 110be Compacting 1@1 + 2@2 files
+2026/06/30-21:06:58.385 110be Generated table #11422@1: 6 keys, 2442487 bytes
+2026/06/30-21:06:58.406 110be Generated table #11423@1: 4 keys, 3541291 bytes
+2026/06/30-21:06:58.406 110be Compacted 1@1 + 2@2 files => 5983778 bytes
+2026/06/30-21:06:58.410 110be compacted to: files[ 0 5 10 0 0 0 0 ]
+2026/06/30-21:06:58.411 110be Delete type=2 #11412
+2026/06/30-21:06:58.411 110be Delete type=2 #11394
+2026/06/30-21:06:58.411 110be Delete type=2 #11421
+2026/06/30-21:07:56.208 110b4 Level-0 table #11425: started
+2026/06/30-21:07:56.263 110b4 Level-0 table #11425: 9533049 bytes OK
+2026/06/30-21:07:56.268 110b4 Delete type=0 #11409
+2026/06/30-21:07:59.274 110b4 Level-0 table #11427: started
+2026/06/30-21:07:59.334 110b4 Level-0 table #11427: 10306093 bytes OK
+2026/06/30-21:07:59.339 110b4 Delete type=0 #11424

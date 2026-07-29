@@ -1,18 +1,8 @@
 {
 	"file_history":
 	[
-		"/home/pd0rk1n/.smbcredentials",
-		"/home/pd0rk1n/.config/fish/config.fish",
-		"/home/pd0rk1n/.config/fish-old/config.fish",
-		"/home/pd0rk1n/.config/bspwm/sxhkd/sxhkdrc",
-		"/mnt/plex/1tb/backup-Kiro-pd0rk1n/data/0/1",
-		"/mnt/plex/1tb/backup-Kiro-pd0rk1n/README",
-		"/mnt/plex/1tb/backup-Kiro-pd0rk1n/config",
-		"/run/media/pd0rk1n/dad7098b-c06b-4a9d-a898-320c645d3117/etc/fstab",
-		"/etc/fstab",
-		"/etc/exports",
-		"/home/pd0rk1n/.config/qtile/sxhkd/sxhkdrc",
 		"/home/pd0rk1n/.config/qtile/config.py",
+		"/run/media/pd0rk1n/dad7098b-c06b-4a9d-a898-320c645d3117/home/pd0rk1n/.config/qtile/sxhkd/sxhkdrc",
 		"/home/pd0rk1n/.config/qtile/keybindings.txt"
 	],
 	"folder_history":
@@ -21,16 +11,16 @@
 	"last_version": 4200,
 	"last_window_id": 1,
 	"log_indexing": false,
-	"next_update_check": 1782922277,
+	"next_update_check": 1785210264,
 	"settings":
 	{
 		"new_window_full_screen": false,
-		"new_window_height": 1040.0,
+		"new_window_height": 0.0,
 		"new_window_maximized": true,
 		"new_window_position":
 		[
-			0.0,
-			29.0
+			974.0,
+			81.0
 		],
 		"new_window_settings":
 		{
@@ -71,25 +61,15 @@
 			},
 			"file_history":
 			[
-				"/home/pd0rk1n/.config/hypr/hyprlock.conf",
-				"/home/pd0rk1n/.config/hypr/hyprland.lua",
-				"/home/pd0rk1n/.smbcredentials",
-				"/home/pd0rk1n/.config/fish/config.fish",
-				"/home/pd0rk1n/.config/fish-old/config.fish",
-				"/home/pd0rk1n/.config/bspwm/sxhkd/sxhkdrc",
-				"/mnt/plex/1tb/backup-Kiro-pd0rk1n/data/0/1",
-				"/mnt/plex/1tb/backup-Kiro-pd0rk1n/README",
-				"/mnt/plex/1tb/backup-Kiro-pd0rk1n/config",
-				"/run/media/pd0rk1n/dad7098b-c06b-4a9d-a898-320c645d3117/etc/fstab",
-				"/etc/fstab",
-				"/etc/exports",
-				"/home/pd0rk1n/.config/qtile/sxhkd/sxhkdrc",
+				"/run/media/pd0rk1n/dad7098b-c06b-4a9d-a898-320c645d3117/home/pd0rk1n/.config/qtile/scripts/autostart.sh",
 				"/home/pd0rk1n/.config/qtile/config.py",
+				"/home/pd0rk1n/.config/qtile/sxhkd/sxhkdrc",
+				"/run/media/pd0rk1n/dad7098b-c06b-4a9d-a898-320c645d3117/home/pd0rk1n/.config/qtile/sxhkd/sxhkdrc",
 				"/home/pd0rk1n/.config/qtile/keybindings.txt"
 			],
 			"find":
 			{
-				"height": 44.0
+				"height": 0.0
 			},
 			"find_in_files":
 			{
@@ -103,7 +83,6 @@
 				"case_sensitive": false,
 				"find_history":
 				[
-					"grub"
 				],
 				"highlight": true,
 				"in_selection": false,
@@ -122,7 +101,7 @@
 			},
 			"incremental_find":
 			{
-				"height": 32.0
+				"height": 0.0
 			},
 			"input":
 			{
@@ -139,7 +118,7 @@
 			"pinned_build_system": "",
 			"replace":
 			{
-				"height": 60.0
+				"height": 0.0
 			},
 			"save_all_on_build": true,
 			"select_file":
@@ -179,7 +158,7 @@
 			{
 			}
 		},
-		"new_window_width": 1906.0
+		"new_window_width": 0.0
 	},
 	"windows":
 	[
@@ -193,68 +172,27 @@
 			"buffers":
 			[
 				{
-					"file": "/home/pd0rk1n/.config/hypr/hyprland.lua",
+					"file": "/home/pd0rk1n/.config/qtile/sxhkd/sxhkdrc",
 					"settings":
 					{
-						"buffer_size": 17843,
-						"encoding": "UTF-8",
+						"buffer_size": 7692,
 						"line_ending": "Unix"
-					},
-					"undo_stack":
-					[
-						[
-							12,
-							3,
-							"left_delete",
-							null,
-							"AwAAAJ4QAAAAAAAAnhAAAAAAAAABAAAALJ0QAAAAAAAAnRAAAAAAAAABAAAAZZwQAAAAAAAAnBAAAAAAAAABAAAAYg",
-							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACfEAAAAAAAAJ8QAAAAAAAAAAAAAAAA8L8"
-						],
-						[
-							3,
-							9,
-							"left_delete",
-							null,
-							"CQAAALMDAAAAAAAAswMAAAAAAAABAAAAebIDAAAAAAAAsgMAAAAAAAABAAAAdLEDAAAAAAAAsQMAAAAAAAABAAAAdLADAAAAAAAAsAMAAAAAAAABAAAAaa8DAAAAAAAArwMAAAAAAAABAAAAcq4DAAAAAAAArgMAAAAAAAABAAAAY60DAAAAAAAArQMAAAAAAAABAAAAYawDAAAAAAAArAMAAAAAAAABAAAAbKsDAAAAAAAAqwMAAAAAAAABAAAAYQ",
-							"AQAAAAAAAAABAAAAtAMAAAAAAAC0AwAAAAAAAAAAAAAAAPC/"
-						],
-						[
-							4,
-							1,
-							"insert",
-							{
-								"characters": "xfce"
-							},
-							"BAAAAKsDAAAAAAAArAMAAAAAAAAAAAAArAMAAAAAAACtAwAAAAAAAAAAAACtAwAAAAAAAK4DAAAAAAAAAAAAAK4DAAAAAAAArwMAAAAAAAAAAAAA",
-							"AQAAAAAAAAABAAAAqwMAAAAAAACrAwAAAAAAAAAAAAAAAPC/"
-						],
-						[
-							5,
-							1,
-							"insert",
-							{
-								"characters": "4-term"
-							},
-							"BgAAAK8DAAAAAAAAsAMAAAAAAAAAAAAAsAMAAAAAAACxAwAAAAAAAAAAAACxAwAAAAAAALIDAAAAAAAAAAAAALIDAAAAAAAAswMAAAAAAAAAAAAAswMAAAAAAAC0AwAAAAAAAAAAAAC0AwAAAAAAALUDAAAAAAAAAAAAAA",
-							"AQAAAAAAAAABAAAArwMAAAAAAACvAwAAAAAAAAAAAAAAAPC/"
-						],
-						[
-							6,
-							1,
-							"insert",
-							{
-								"characters": "inal"
-							},
-							"BAAAALUDAAAAAAAAtgMAAAAAAAAAAAAAtgMAAAAAAAC3AwAAAAAAAAAAAAC3AwAAAAAAALgDAAAAAAAAAAAAALgDAAAAAAAAuQMAAAAAAAAAAAAA",
-							"AQAAAAAAAAABAAAAtQMAAAAAAAC1AwAAAAAAAAAAAAAAAPC/"
-						]
-					]
+					}
 				},
 				{
-					"file": "/home/pd0rk1n/.config/hypr/hyprlock.conf",
+					"file": "/home/pd0rk1n/.config/qtile/config.py",
 					"settings":
 					{
-						"buffer_size": 2483,
+						"buffer_size": 19679,
+						"encoding": "UTF-8",
+						"line_ending": "Unix"
+					}
+				},
+				{
+					"file": "/run/media/pd0rk1n/dad7098b-c06b-4a9d-a898-320c645d3117/home/pd0rk1n/.config/qtile/scripts/autostart.sh",
+					"settings":
+					{
+						"buffer_size": 3432,
 						"encoding": "UTF-8",
 						"line_ending": "Unix"
 					}
@@ -292,23 +230,13 @@
 			},
 			"file_history":
 			[
-				"/home/pd0rk1n/.smbcredentials",
-				"/home/pd0rk1n/.config/fish/config.fish",
-				"/home/pd0rk1n/.config/fish-old/config.fish",
-				"/home/pd0rk1n/.config/bspwm/sxhkd/sxhkdrc",
-				"/mnt/plex/1tb/backup-Kiro-pd0rk1n/data/0/1",
-				"/mnt/plex/1tb/backup-Kiro-pd0rk1n/README",
-				"/mnt/plex/1tb/backup-Kiro-pd0rk1n/config",
-				"/run/media/pd0rk1n/dad7098b-c06b-4a9d-a898-320c645d3117/etc/fstab",
-				"/etc/fstab",
-				"/etc/exports",
-				"/home/pd0rk1n/.config/qtile/sxhkd/sxhkdrc",
 				"/home/pd0rk1n/.config/qtile/config.py",
+				"/run/media/pd0rk1n/dad7098b-c06b-4a9d-a898-320c645d3117/home/pd0rk1n/.config/qtile/sxhkd/sxhkdrc",
 				"/home/pd0rk1n/.config/qtile/keybindings.txt"
 			],
 			"find":
 			{
-				"height": 44.0
+				"height": 0.0
 			},
 			"find_in_files":
 			{
@@ -322,7 +250,6 @@
 				"case_sensitive": false,
 				"find_history":
 				[
-					"grub"
 				],
 				"highlight": true,
 				"in_selection": false,
@@ -346,43 +273,42 @@
 					[
 						{
 							"buffer": 0,
-							"file": "/home/pd0rk1n/.config/hypr/hyprland.lua",
-							"selected": true,
+							"file": "/home/pd0rk1n/.config/qtile/sxhkd/sxhkdrc",
 							"semi_transient": false,
 							"settings":
 							{
-								"buffer_size": 17843,
+								"buffer_size": 7692,
 								"regions":
 								{
 								},
 								"selection":
 								[
 									[
-										10455,
-										10461
+										411,
+										411
 									]
 								],
 								"settings":
 								{
-									"syntax": "Packages/Lua/Lua.sublime-syntax",
-									"tab_size": 2,
+									"syntax": "Packages/Text/Plain text.tmLanguage",
+									"tab_size": 4,
 									"translate_tabs_to_spaces": true
 								},
 								"translation.x": 0.0,
-								"translation.y": 4832.0,
+								"translation.y": 0.0,
 								"zoom_level": 1.0
 							},
-							"stack_index": 0,
+							"stack_index": 2,
 							"stack_multiselect": false,
 							"type": "text"
 						},
 						{
 							"buffer": 1,
-							"file": "/home/pd0rk1n/.config/hypr/hyprlock.conf",
+							"file": "/home/pd0rk1n/.config/qtile/config.py",
 							"semi_transient": false,
 							"settings":
 							{
-								"buffer_size": 2483,
+								"buffer_size": 19679,
 								"regions":
 								{
 								},
@@ -395,15 +321,47 @@
 								],
 								"settings":
 								{
-									"syntax": "Packages/Text/Plain text.tmLanguage",
+									"syntax": "Packages/Python/Python.sublime-syntax",
 									"tab_size": 4,
 									"translate_tabs_to_spaces": true
 								},
 								"translation.x": 0.0,
-								"translation.y": 1518.0,
+								"translation.y": 3933.0,
 								"zoom_level": 1.0
 							},
 							"stack_index": 1,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 2,
+							"file": "/run/media/pd0rk1n/dad7098b-c06b-4a9d-a898-320c645d3117/home/pd0rk1n/.config/qtile/scripts/autostart.sh",
+							"selected": true,
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 3432,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										0,
+										0
+									]
+								],
+								"settings":
+								{
+									"syntax": "Packages/ShellScript/Bash.sublime-syntax",
+									"tab_size": 2,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 0.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 0,
 							"stack_multiselect": false,
 							"type": "text"
 						}
@@ -412,7 +370,7 @@
 			],
 			"incremental_find":
 			{
-				"height": 32.0
+				"height": 0.0
 			},
 			"input":
 			{
@@ -449,11 +407,11 @@
 				]
 			},
 			"pinned_build_system": "",
-			"position": "0,1,0,0,0,0,0,946,1036,1920,1080,0",
+			"position": "0,1,0,0,0,972,50,1904,1064,1920,1080,0",
 			"project": "",
 			"replace":
 			{
-				"height": 60.0
+				"height": 0.0
 			},
 			"save_all_on_build": true,
 			"select_file":

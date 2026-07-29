@@ -1,0 +1,2 @@
+{"timestamp":54863,"category":"browser.backup","name":"backup_detection_complete","extra":{"restore_id":"","glean_timestamp":"1785122763899","source":"onboarding","count":"0","location":"none","backup_timestamp":"0"}}
+{"timestamp":54863,"category":"browser.backup","name":"backup_detection_complete","extra":{"location":"none","backup_timestamp":"0","restore_id":"","count":"0","source":"onboarding","glean_timestamp":"1785122763899"}}

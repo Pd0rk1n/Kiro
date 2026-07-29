@@ -1,37 +1,24 @@
-#
-# config.fish — your personal fish configuration
-#
-# Kiro's default aliases, functions, environment and prompt settings live in:
-#
-#     /usr/share/kiro/fish/kiro-config.fish
-#
-# That file is owned by the kiro-fish-config package and is OVERWRITTEN on every
-# upgrade — do not edit it. The `source` line below loads it.
-#
-# THIS file (~/.config/fish/config.fish) is yours. It is loaded last and never
-# touched by upgrades, so it is the right place for your own settings:
-#   • add your aliases, functions and variables BELOW the source line —
-#     because they load last, they override the Kiro defaults
-#   • to drop a Kiro default, redefine or erase it here
-#     (e.g. `functions -e backup`, or `alias ll 'ls -l'`)
-#   • to opt out of Kiro's defaults entirely, delete the source line
-#
+###
+# https://fishshell.com/docs/current/index.html
+# https://github.com/jorgebucaran/cookbook.fish
 
-source /usr/share/kiro/fish/kiro-config.fish
+# themes
+# https://github.com/oh-my-fish/oh-my-fish/blob/master/docs/Themes.md
 
-#######################################################################
+# Plugins
+# https://github.com/jethrokuan/fzf
+# https://github.com/IlanCosman/tide.git - fisher install IlanCosman/tide@v5
+# https://github.com/jhillyerd/plugin-git
+
+# tools
+# https://github.com/jorgebucaran/fisher
+# https://github.com/oh-my-fish/oh-my-fish
+# https://github.com/danhper/fundle
 
 #set VIRTUAL_ENV_DISABLE_PROMPT "1"
 
 if not status --is-interactive
   exit
-end
-
-# Add user-local bins to PATH (mirrors .zshrc)
-for dir in $HOME/.bin $HOME/.local/bin
-    if test -d $dir; and not contains $dir $PATH
-        set -gx PATH $dir $PATH
-    end
 end
 
 # Load private config
@@ -52,17 +39,23 @@ end
 # reload fish config
 function reload
     exec fish
+    set -l config (status -f)
+    echo "reloading: $config"
 end
 
+# User paths
+set -e fish_user_paths
+set -U fish_user_paths $HOME/.bin $HOME/.local/bin $HOME/Applications $fish_user_paths
+
 # Starship prompt
-#if command -sq starship
-#    starship init fish | source
-#end
+if command -sq starship
+    starship init fish | source
+end
 
 # sets tools
 set -x EDITOR nano
 set -x VISUAL nano
-#set -x TERM alacritty
+set -x TERM xfce4-terminal
 # Sets the terminal type for proper colors
 set TERM "xterm-256color"
 
@@ -79,6 +72,15 @@ set -x FZF_DEFAULT_OPTS "--color=16,header:13,info:5,pointer:3,marker:9,spinner:
 set -x MANPAGER "sh -c 'col -bx | bat -l man -p'"
 set -x MANROFFOPT "-c"
 set -g theme_nerd_fonts yes
+
+
+if status --is-login
+    set -gx PATH $PATH ~/.bin
+end
+
+if status --is-login
+    set -gx PATH $PATH ~/.local/bin
+end
 
 if type -q bat
     alias cat="bat --paging=never"
@@ -101,7 +103,7 @@ end
 #  echo
 #end
 
-if type -q tree
+if test tree >/dev/null
     function l1;  tree --dirsfirst -ChFL 1 $argv; end
     function l2;  tree --dirsfirst -ChFL 2 $argv; end
     function l3;  tree --dirsfirst -ChFL 3 $argv; end
@@ -149,7 +151,7 @@ function ex --description "Extract bundled & compressed files"
             case '*.bz2'
                 bunzip2 $argv[1]
             case '*.rar'
-                unrar x $argv[1]
+                unrar $argv[1]
             case '*.gz'
                 gunzip $argv[1]
             case '*.tar'
@@ -165,7 +167,7 @@ function ex --description "Extract bundled & compressed files"
             case '*.7z'
                 7z $argv[1]
             case '*.deb'
-                ar x $argv[1]
+                ar $argv[1]
             case '*.tar.xz'
                 tar xf $argv[1]
             case '*.tar.zst'
@@ -193,7 +195,7 @@ end
 alias la="ls -a"
 #alias ll="ls -alFh"
 alias l="ls"
-alias l.="ls -A | grep -E '^\\.'"
+alias l.="ls -A | egrep '^\.'"
 alias listdir="ls -d */ > list"
 
 #pacman
@@ -212,11 +214,7 @@ end
 
 alias depends='function_depends'
 
-if type -q eza
-    alias ls="eza"
-    alias ls="eza -a --icons --color=always --group-directories-first"
-    alias ll="eza -lag --icons --color=always --group-directories-first --octal-permissions"
-else if type -q exa
+if type -q exa
     alias ls="exa"
     alias ls="exa -a --icons --color=always --group-directories-first"
     alias ll="exa -lag --icons --color=always --group-directories-first --octal-permissions"
@@ -231,14 +229,6 @@ alias updte="sudo pacman -Syyu"
 alias updqte="sudo pacman -Syyu"
 alias upqll="paru -Syu --noconfirm"
 alias upal="paru -Syu --noconfirm"
-alias ua="paru -Syu --noconfirm"
-alias u="sudo pacman -Syyu"
-alias up="./up.sh"
-alias build="./build.sh"
-alias setup="./setup.sh"
-
-#claude code
-alias c="claude"
 
 ## Colorize the grep command output for ease of use (good for log files)##
 alias grep="grep --color=auto"
@@ -263,8 +253,11 @@ alias setlocales="sudo localectl set-x11-keymap be && sudo localectl set-locale 
 alias unlock="sudo rm /var/lib/pacman/db.lck"
 alias rmpacmanlock="sudo rm /var/lib/pacman/db.lck"
 
+#logout unlock
+alias rmlogoutlock="sudo rm /tmp/arcologout.lock"
+
 #which graphical card is working
-alias whichvga="/usr/local/bin/kiro-which-vga"
+alias whichvga="/usr/local/bin/edu-which-vga"
 
 #free
 alias free="free -mt"
@@ -281,7 +274,7 @@ alias merge="xrdb -merge ~/.Xresources"
 # Aliases for software managment
 # pacman
 alias update="sudo pacman -Syyu"
-alias upd="sudo pacman -Syu"
+alias upd="sudo pacman -Syyu"
 
 # paru as aur helper - updates everything
 alias pksyua="paru -Syu --noconfirm"
@@ -292,18 +285,24 @@ alias upa="paru -Syu --noconfirm"
 alias psa="ps auxf"
 alias psgrep="ps aux | grep -v grep | grep -i -e VSZ -e"
 
+#grub update
+alias update-grub="sudo grub-mkconfig -o /boot/grub/grub.cfg"
+alias grub-update="sudo grub-mkconfig -o /boot/grub/grub.cfg"
+#grub issue 08/2022
+alias install-grub-efi="sudo grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=ArcoLinux"
+
 #add new fonts
 alias update-fc="sudo fc-cache -fv"
 
 #copy/paste all content of /etc/skel over to home folder - backup of config created - beware
-#skel alias has been replaced with a script at /usr/local/bin/kiro-skell
+#skel alias has been replaced with a script at /usr/local/bin/skel
 
 #backup contents of /etc/skel to hidden backup folder in home/user
 alias bupskel="cp -Rf /etc/skel ~/.skel-backup-(date +%Y.%m.%d-%H.%M.%S)"
 
 #copy shell configs
-alias cb='cp /etc/skel/.bashrc ~/.bashrc && echo "Copied."'
-alias cz='cp /etc/skel/.zshrc ~/.zshrc && echo "Copied."'
+alias cb="cp /etc/skel/.bashrc ~/.bashrc && echo "Copied.""
+alias cz="cp /etc/skel/.zshrc ~/.zshrc && echo "Copied.""
 alias cf="cp /etc/skel/.config/fish/config.fish ~/.config/fish/config.fish && exec fish"
 
 #switch between bash, zsh and fish
@@ -395,20 +394,21 @@ alias listaur="sudo pacman -Qqem"
 
 #clear
 alias clean="clear; seq 1 (tput cols) | sort -R | sparklines | lolcat"
-alias cls="clear; seq 1 (tput cols) | sort -R | sparklines | lolcat"
+alias cls="clear; seq 1 $(tput cols) | sort -R | sparklines | lolcat"
 
 #search content with ripgrep
 alias rg="rg --sort path"
 
 #get the error messages from journalctl
 alias jctl="journalctl -p 3 -xb"
-alias jclean="sudo journalctl --rotate && sudo journalctl --vacuum-time=1s"
 
 #nano for important configuration files
 #know what you do in these files
+alias nlxdm="sudo $EDITOR /etc/lxdm/lxdm.conf"
 alias nlightdm="sudo $EDITOR /etc/lightdm/lightdm.conf"
 alias npacman="sudo $EDITOR /etc/pacman.conf"
-alias ncalamareslog="sudo $EDITOR /var/log/Calamares.log"
+alias ngrub="sudo $EDITOR /etc/default/grub"
+alias nconfgrub="sudo $EDITOR /boot/grub/grub.cfg"
 alias nmakepkg="sudo $EDITOR /etc/makepkg.conf"
 alias nmkinitcpio="sudo $EDITOR /etc/mkinitcpio.conf"
 alias nmirrorlist="sudo $EDITOR /etc/pacman.d/mirrorlist"
@@ -426,20 +426,22 @@ alias nresolv="sudo $EDITOR /etc/resolv.conf"
 alias nb="$EDITOR ~/.bashrc"
 alias nz="$EDITOR ~/.zshrc"
 alias nf="$EDITOR ~/.config/fish/config.fish"
+alias nneofetch="$EDITOR ~/.config/neofetch/config.conf"
 alias nfastfetch="$EDITOR ~/.config/fastfetch/config.jsonc"
 alias nplymouth="sudo $EDITOR /etc/plymouth/plymouthd.conf"
 alias nvconsole="sudo $EDITOR /etc/vconsole.conf"
 alias nenvironment="sudo $EDITOR /etc/environment"
 alias nloader="sudo $EDITOR /boot/efi/loader/loader.conf"
+alias nrefind="sudo $EDITOR /boot/refind_linux.conf"
 alias nalacritty="$EDITOR /home/$USER/.config/alacritty/alacritty.toml"
+alias nemptty="sudo $EDITOR /etc/emptty/conf"
 alias nkitty="$EDITOR ~/.config/kitty/kitty.conf"
-function nhblockallow --description "Edit /etc/hblock/allow.list with nano, creating dir/file if missing"
-    if not test -f /etc/hblock/allow.list
-        sudo mkdir -p /etc/hblock
-        sudo touch /etc/hblock/allow.list
-    end
-    sudo nano /etc/hblock/allow.list
-end
+alias npicom="$EDITOR ~/.config/arco-chadwm/picom/picom.conf"
+
+#removing packages
+alias rvariety="edu-remove-variety"
+alias rkmix="edu-remove-kmix"
+alias rconky="edu-remove-conky"
 
 #reading logs with bat
 alias lcalamares="bat /var/log/Calamares.log"
@@ -462,31 +464,32 @@ alias fix-keyserver="[ -d ~/.gnupg ] || mkdir ~/.gnupg ; cp /etc/pacman.d/gnupg/
 
 #fixes
 alias fix-permissions="sudo chown -R $USER:$USER ~/.config ~/.local"
-alias keyfix="/usr/local/bin/kiro-fix-pacman-keys"
-alias key-fix="/usr/local/bin/kiro-fix-pacman-keys"
-alias keys-fix="/usr/local/bin/kiro-fix-pacman-keys"
-alias fixkey="/usr/local/bin/kiro-fix-pacman-keys"
-alias fixkeys="/usr/local/bin/kiro-fix-pacman-keys"
-alias fix-key="/usr/local/bin/kiro-fix-pacman-keys"
-alias fix-keys="/usr/local/bin/kiro-fix-pacman-keys"
-alias fix-pacman-conf="/usr/local/bin/kiro-fix-pacman-conf"
-alias fix-pacman-keyserver="/usr/local/bin/kiro-fix-gpg-conf"
-alias fix-archlinux-mirrors="/usr/local/bin/kiro-fix-mirrors"
+alias keyfix="/usr/local/bin/edu-fix-pacman-databases-and-keys"
+alias key-fix="/usr/local/bin/edu-fix-pacman-databases-and-keys"
+alias keys-fix="/usr/local/bin/edu-fix-pacman-databases-and-keys"
+alias fixkey="/usr/local/bin/edu-fix-pacman-databases-and-keys"
+alias fixkeys="/usr/local/bin/edu-fix-pacman-databases-and-keys"
+alias fix-key="/usr/local/bin/edu-fix-pacman-databases-and-keys"
+alias fix-keys="/usr/local/bin/edu-fix-pacman-databases-and-keys"
+alias fix-pacman-conf="/usr/local/bin/edu-fix-pacman-conf"
+alias fix-pacman-keyserver="/usr/local/bin/edu-fix-pacman-gpg-conf"
+alias fix-archlinux-mirrors="/usr/local/bin/edu-fix-archlinux-servers"
 
 #maintenance
-alias big='expac -H M "%m\t%n" | sort -h | nl'
+alias big="expac -H M "%m\t%n" | sort -h | nl"
 
 #hblock (stop tracking with hblock)
 #use unhblock to stop using hblock
 alias unhblock="hblock -S none -D none"
 
 #systeminfo
-alias probe="sudo kiro-probe"
+alias probe="sudo edu-probe"
 alias sysfailed="systemctl list-units --failed"
 
 #shutdown or reboot
 alias ssn="sudo shutdown now"
 alias sr="reboot"
+alias srfs='sudo systemctl reboot --firmware-setup'
 
 #give the list of all installed desktops - xsessions desktops
 alias xd="ls /usr/share/xsessions"
@@ -507,8 +510,8 @@ alias grh="git reset --hard"
 alias pamac-unlock="sudo rm /var/tmp/pamac/dbs/db.lock"
 
 
-# git — force-pushes to master, use with caution
-alias undopush="git push -f origin HEAD^:master"
+# git
+alias undopush "git push -f origin HEAD^:master"
 
 
 # colors to set or unset
@@ -531,16 +534,64 @@ set fish_color_operator "#fe8019"
 set fish_color_param "#81a2be"
 set fish_color_quote "#b8bb26"
 set fish_color_redirection "#d3869b"
-set fish_color_selection white --bold --background=brblack
+set fish_color_search_match bryellow background=brblack
+set fish_color_selection white --bold background=brblack
 set fish_color_status red
 set fish_color_user brgreen
 set fish_color_valid_path --underline
 set fish_pager_color_completion normal
 set fish_pager_color_description "#B3A06D" yellow
+set fish_pager_color_prefix normal --bold underline
 set fish_pager_color_prefix white --bold --underline
 set fish_pager_color_progress brwhite --background=cyan
 set fish_color_search_match --background="#60AEFF"
 
-# reporting tools - leave this in for ATT
+
+alias fixtray="/home/pd0rk1n/.local/bin/restart-tray-apps.sh"
+
+function y
+    set tmp (mktemp -t "yazi-cwd.XXXXXX")
+    command yazi $argv --cwd-file="$tmp"
+    if read -z cwd < "$tmp"; and [ -n "$cwd" ]; and [ "$cwd" != "$PWD" ]
+        builtin cd -- "$cwd"
+    end
+    rm -f -- "$tmp"
+end
+
+function yazi-1tb
+    set mount /run/user/(id -u)/gvfs/smb-share:server=10.0.0.19,share=1tb
+    if not test -d $mount
+        echo "Mounting 1TB share..."
+        gio mount smb://10.0.0.19/1tb
+        sleep 1
+    end
+    yazi $mount
+end
+
+function yazi-4tb
+    set mount /run/user/(id -u)/gvfs/smb-share:server=10.0.0.19,share=4tb
+    if not test -d $mount
+        echo "Mounting 4TB share..."
+        gio mount smb://10.0.0.19/4tb
+        sleep 1
+    end
+    yazi $mount
+end
+
+function yazi-6tb
+    set mount /run/user/(id -u)/gvfs/smb-share:server=10.0.0.19,share=6tb
+    if not test -d $mount
+        echo "Mounting 6TB share..."
+        gio mount smb://10.0.0.19/6tb
+        sleep 1
+    end
+    yazi $mount
+end
+
+#fastfetch
+#fastfetch --logo tux
+#neofetch
+#neofetch --ascii_distro tux
+
+# reporting tools
 fastfetch
-starship init fish | source

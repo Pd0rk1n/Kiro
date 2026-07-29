@@ -1,86 +1,146 @@
-# Dracula-themed Starship prompt for Fish
-# ✔ Cursor below segment bar
-# ✔ 1-line visual gap
-# ✔ Nerd Font support
-# ✔ Multi-line format (Powerlevel10k-style)
-# ✔ No warnings
+# Starship prompt — Kiro powerline, dual palette
+# Docs: https://starship.rs/config/
+#
+# Powerline theme: requires a Nerd Font in your terminal for the segment
+# separators and glyphs (Kiro ships one by default). Retheme the whole
+# prompt by swapping the `palette =` line below — modules reference
+# role-based palette keys only (dir_bg, git_fg, ...), never raw colours, so
+# every palette controls both its backgrounds AND its text contrast.
 
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Insert a blank line between shell prompts
 add_newline = true
 
+# Active colour palette — swap this one line to re-theme the whole prompt
+#   "kiro" = gruvbox dark + orange signature (Kiro default)
+#   "tide" = Tide rainbow / Tango palette (jorgebucaran tide colours)
+palette = "tide"
+
+# Segment order + powerline separators. Each \ joins to the next module
+# with no gap;  is the sharp transition (Tide's), repeated as the
+# end cap. Flat sharp start — no leading cap.
 format = """
-[](#282a36)\
 $os\
+[](fg:sig_bg bg:user_bg)\
 $username\
-[](bg:#44475a fg:#282a36)\
-$hostname\
-[](fg:#44475a bg:#6272a4)\
+[](fg:user_bg bg:dir_bg)\
 $directory\
-[](fg:#6272a4 bg:#8be9fd)\
+[](fg:dir_bg bg:git_bg)\
 $git_branch\
 $git_status\
-[](fg:#8be9fd bg:#50fa7b)\
-$nodejs\
+[](fg:git_bg bg:lang_bg)\
 $python\
+$nodejs\
 $rust\
-[](fg:#50fa7b bg:#bd93f9)\
-$cmd_duration\
-[](fg:#bd93f9)
+[](fg:lang_bg bg:time_bg)\
+$time\
+[](fg:time_bg)\
+$line_break\
+$character"""
 
-$character
-"""
+# ── Tide rainbow theme (Tango palette — jorgebucaran/tide) ──────────
+# Values lifted from the live `tide` install (rainbow preset).
+[palettes.tide]
+sig_bg   = "#4d4d4d"  # os + username segment background (Tide os_bg)
+sig_icon = "#1793d1"  # OS glyph — Arch blue (Tide os_color)
+sig_fg   = "#d7af87"  # context tan (unused now username has user_fg)
+user_bg  = "#1793d1"  # username segment background — Arch blue
+user_fg  = "#ffffff"  # username text — white
+dir_bg   = "#3465a4"  # directory — Tango blue (Tide pwd_bg)
+dir_fg   = "#e4e4e4"  # directory text — light (Tide pwd dirs)
+git_bg   = "#4e9a06"  # git — Tango green (Tide git_bg)
+git_fg   = "#000000"  # git text — black (Tide git colours)
+lang_bg  = "#c4a000"  # language versions — gold (Tide cmd_duration/gold)
+lang_fg  = "#000000"  # language text — black
+time_bg  = "#d3d7cf"  # clock — light grey (Tide time_bg)
+time_fg  = "#000000"  # clock text — black (Tide time_color)
+char_ok  = "#5fd700"  # prompt char success (Tide character_color)
+char_err = "#ff0000"  # prompt char failure (Tide character_color_failure)
+char_vi  = "#c4a000"  # prompt char in vi command mode
 
+# ── Kiro default theme (gruvbox dark + orange signature) ────────────
+[palettes.kiro]
+sig_bg   = "#fe8019"  # gruvbox orange — Kiro signature (os + username)
+sig_icon = "#fbf1c7"
+sig_fg   = "#fbf1c7"
+user_bg  = "#fe8019"  # username segment bg — same as sig (no split)
+user_fg  = "#fbf1c7"  # username text (gruvbox cream)
+dir_bg   = "#d79921"  # gruvbox yellow
+dir_fg   = "#fbf1c7"
+git_bg   = "#98971a"  # gruvbox green
+git_fg   = "#fbf1c7"
+lang_bg  = "#689d6a"  # gruvbox aqua
+lang_fg  = "#fbf1c7"
+time_bg  = "#665c54"
+time_fg  = "#fbf1c7"
+char_ok  = "#98971a"
+char_err = "#fb4934"
+char_vi  = "#d79921"
+
+# OS icon — leads the signature segment
 [os]
-format = "[ ](bg:#282a36 fg:#bd93f9)"
 disabled = false
+style = "bg:sig_bg fg:sig_icon"
 
+[os.symbols]
+Arch = "󰣇"
+
+# Username — always shown as part of the signature segment
 [username]
-style_user = "bg:#282a36 fg:#f8f8f2"
-style_root = "bg:#282a36 fg:#ff5555"
-format = "[ $user ]($style)"
 show_always = true
+style_user = "bg:user_bg fg:user_fg"
+style_root = "bg:user_bg fg:user_fg"
+format = '[ $user ]($style)'
 
-[hostname]
-ssh_only = false
-format = "[ $hostname ]($style)"
-style = "bg:#44475a fg:#f8f8f2"
-
+# Current directory
 [directory]
-style = "bg:#6272a4 fg:#f8f8f2"
-read_only = " "
-read_only_style = "fg:#ff5555"
+style = "fg:dir_fg bg:dir_bg"
 format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " "
 
+# Git branch
 [git_branch]
 symbol = ""
-format = "[ $symbol $branch ]($style)"
-style = "bg:#8be9fd fg:#282a36"
+style = "bg:git_bg"
+format = '[[ $symbol $branch ](fg:git_fg bg:git_bg)]($style)'
 
+# Git working-tree status
 [git_status]
-style = "bg:#8be9fd fg:#282a36"
-format = "[ $all_status$ahead_behind ]($style)"
+style = "bg:git_bg"
+format = '[[($all_status$ahead_behind )](fg:git_fg bg:git_bg)]($style)'
+
+# ── Language / tool versions (shown only in relevant projects) ──
+[python]
+symbol = ""
+style = "bg:lang_bg"
+format = '[[ $symbol( $version) ](fg:lang_fg bg:lang_bg)]($style)'
 
 [nodejs]
 symbol = ""
-style = "bg:#50fa7b fg:#282a36"
-format = "[ $symbol $version ]($style)"
-
-[python]
-symbol = ""
-style = "bg:#50fa7b fg:#282a36"
-format = "[ $symbol $version ]($style)"
+style = "bg:lang_bg"
+format = '[[ $symbol( $version) ](fg:lang_fg bg:lang_bg)]($style)'
 
 [rust]
 symbol = ""
-style = "bg:#50fa7b fg:#282a36"
-format = "[ $symbol $version ]($style)"
+style = "bg:lang_bg"
+format = '[[ $symbol( $version) ](fg:lang_fg bg:lang_bg)]($style)'
 
-[cmd_duration]
-min_time = 500
-style = "bg:#bd93f9 fg:#282a36"
-format = "[  $duration ]($style)"
+# Clock — closes the bar
+[time]
+disabled = false
+time_format = "%R"
+style = "bg:time_bg"
+format = '[[  $time ](fg:time_fg bg:time_bg)]($style)'
 
+[line_break]
+disabled = false
+
+# Prompt character on the second line
 [character]
-success_symbol = "[❯](fg:#50fa7b)"
-error_symbol = "[❯](fg:#ff5555)"
-vicmd_symbol = "[❮](fg:#f1fa8c)"
-
+disabled = false
+success_symbol = '[➜](bold fg:char_ok)'
+error_symbol = '[➜](bold fg:char_err)'
+vimcmd_symbol = '[➜](bold fg:char_vi)'

@@ -37,19 +37,19 @@ white = "0xc0caf5"
 size = 14.0
 
 [font.bold]
-family = "MesloLGS NF"
+family = "Hack Nerd Font Mono"
 style = "Bold"
 
 [font.bold_italic]
-family = "MesloLGS NF"
+family = "Hack Nerd Font Mono"
 style = "Bold Italic"
 
 [font.italic]
-family = "MesloLGS NF"
+family = "Hack Nerd Font Mono"
 style = "Italic"
 
 [font.normal]
-family = "MesloLGS NF"
+family = "Hack Nerd Font Mono"
 style = "Regular"
 
 [[keyboard.bindings]]
@@ -60,34 +60,16 @@ key = "F11"
 history = 50000
 
 [window]
-opacity = 0.74
+opacity = 0.8
 decorations = "Full"
 dynamic_title = true
 startup_mode = "Windowed"
-blur = true
+blur = false
 
 [window.dimensions]
-columns = 100
+columns = 110
 lines = 30
 
 [window.padding]
-x = 15
-y = 15
-
-[cursor]
-thickness = 0.15
-blink_timeout = 5
-unfocused_hollow = true
-
-[cursor.style]
-shape = "Block"
-blinking = "Always"
-
-[selection]
-save_to_clipboard = true
-
-[mouse]
-hide_when_typing = false
-
-[general]
-live_config_reload = true
+x = 10
+y = 10

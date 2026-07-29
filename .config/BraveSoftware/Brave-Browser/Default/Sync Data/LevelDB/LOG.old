@@ -1,3 +1,4 @@
-2026/06/30-21:06:28.331 110bd Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Sync Data/LevelDB/MANIFEST-000001
-2026/06/30-21:06:28.331 110bd Recovering log #63
-2026/06/30-21:06:28.336 110bd Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Sync Data/LevelDB/000063.log 
+2026/07/26-23:52:17.242 8d01 Reusing MANIFEST /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Sync Data/LevelDB/MANIFEST-000001
+2026/07/26-23:52:17.244 8d01 Recovering log #63
+2026/07/26-23:52:17.244 8d01 Reusing old log /home/pd0rk1n/.config/BraveSoftware/Brave-Browser/Default/Sync Data/LevelDB/000063.log 
+2026/07/26-23:52:17.244 8d01 Delete type=0 #3

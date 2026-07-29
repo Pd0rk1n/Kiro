@@ -101,6 +101,7 @@
         <value type="string" value="networkmanager applet"/>
       </property>
       <property name="known-items" type="array">
+        <value type="string" value="Shelly"/>
         <value type="string" value="vlc"/>
         <value type="string" value="obs"/>
         <value type="string" value="Insync"/>
@@ -120,8 +121,8 @@
       <property name="position-search-alternate" type="bool" value="true"/>
       <property name="position-commands-alternate" type="bool" value="true"/>
       <property name="position-categories-alternate" type="bool" value="true"/>
-      <property name="menu-width" type="int" value="439"/>
-      <property name="menu-height" type="int" value="601"/>
+      <property name="menu-width" type="int" value="521"/>
+      <property name="menu-height" type="int" value="641"/>
       <property name="menu-opacity" type="int" value="80"/>
       <property name="command-lockscreen" type="string" value="archlinux-logout"/>
       <property name="command-switchuser" type="string" value="xfce4-session-logout -u"/>
@@ -129,19 +130,19 @@
       <property name="favorites" type="array">
         <value type="string" value="brave-browser.desktop"/>
         <value type="string" value="thunar.desktop"/>
-        <value type="string" value="xfce4-terminal.desktop"/>
         <value type="string" value="archlinux-tweak-tool.desktop"/>
-        <value type="string" value="kiro-iso-builder.desktop"/>
-        <value type="string" value="archlinux-betterlockscreen.desktop"/>
+        <value type="string" value="xfce4-terminal.desktop"/>
         <value type="string" value="xfce-settings-manager.desktop"/>
       </property>
       <property name="recent" type="array">
-        <value type="string" value="brave-browser.desktop"/>
-        <value type="string" value="xfce4-terminal.desktop"/>
         <value type="string" value="thunar.desktop"/>
-        <value type="string" value="xfce-settings-manager.desktop"/>
         <value type="string" value="archlinux-tweak-tool.desktop"/>
-        <value type="string" value="archlinux-betterlockscreen.desktop"/>
+        <value type="string" value="xfce4-terminal.desktop"/>
+        <value type="string" value="brave-browser.desktop"/>
+        <value type="string" value="xfce-settings-manager.desktop"/>
+        <value type="string" value="firefox.desktop"/>
+        <value type="string" value="fish-tweak-tool.desktop"/>
+        <value type="string" value="mintstick.desktop"/>
         <value type="string" value="kiro-news.desktop"/>
       </property>
       <property name="search-actions" type="int" value="7">
@@ -197,7 +198,7 @@
     <property name="plugin-8" type="string" value="pulseaudio">
       <property name="enable-keyboard-shortcuts" type="bool" value="true"/>
       <property name="mpris-players" type="string" value="pragha;spotify"/>
-      <property name="known-players" type="string" value="de.haeckerfelix.Shortwave;Vivaldi;vlc"/>
+      <property name="known-players" type="string" value="de.haeckerfelix.Shortwave;Opera;Vivaldi;vlc"/>
     </property>
   </property>
 </channel>

@@ -1,0 +1,72 @@
+{
+  "candy-icons-git": [
+    {
+      "Url": "https://github.com/EliverLara/candy-icons.git",
+      "Branch": "",
+      "Protocols": [
+        "https"
+      ],
+      "CommitSha": "83512fbcadcb7e1015ebbe1729a1894946b021be"
+    }
+  ],
+  "numix-circle-icon-theme-git": [
+    {
+      "Url": "https://github.com/numixproject/numix-icon-theme-circle.git",
+      "Branch": "",
+      "Protocols": [
+        "https"
+      ],
+      "CommitSha": "6d4a4aad60994e688ab9dc8f021cb4ec86e9e532"
+    }
+  ],
+  "numix-icon-theme-git": [
+    {
+      "Url": "https://github.com/numixproject/numix-icon-theme.git",
+      "Branch": "",
+      "Protocols": [
+        "https"
+      ],
+      "CommitSha": "c876b63326530034e3ac3f9cc66a13b445aca230"
+    }
+  ],
+  "cachyos-ananicy-rules-git": [
+    {
+      "Url": "https://github.com/CachyOS/ananicy-rules",
+      "Branch": "",
+      "Protocols": [
+        "https"
+      ],
+      "CommitSha": "9b3666dde76becb10a8ccbc9969cef21315aa2b3"
+    }
+  ],
+  "paru-git": [
+    {
+      "Url": "https://github.com/morganamilo/paru",
+      "Branch": "",
+      "Protocols": [
+        "https"
+      ],
+      "CommitSha": "9ac3578807a87858651e81a02586ceb947686e7c"
+    }
+  ],
+  "sddm-git": [
+    {
+      "Url": "https://github.com/sddm/sddm.git",
+      "Branch": "develop",
+      "Protocols": [
+        "https"
+      ],
+      "CommitSha": "d7f8b0211f63e91195fa4f6560678c3c107bf3d4"
+    }
+  ],
+  "yay-git": [
+    {
+      "Url": "https://github.com/Jguer/yay.git",
+      "Branch": "next",
+      "Protocols": [
+        "https"
+      ],
+      "CommitSha": "4a5a0f3d3366a162673b126c499ecf4e336a3aeb"
+    }
+  ]
+}

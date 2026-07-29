@@ -1,0 +1,2093 @@
+2026-07-28 21:59:30,823 WARNING libqtile start.py:start():L92 Starting Qtile 0.36.0 from /usr/lib/python3.14/site-packages
+2026-07-28 21:59:31,306 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🎸" (None) switch to text mode
+2026-07-28 21:59:31,324 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🦁" (None) switch to text mode
+2026-07-28 21:59:31,324 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🚀" (None) switch to text mode
+2026-07-28 21:59:31,324 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "📁" (None) switch to text mode
+2026-07-28 21:59:31,372 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 21:59:31,372 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 21:59:31,372 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 21:59:31,373 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 21:59:31,373 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:02:04,316 WARNING libqtile lifecycle.py:_atexit():L34 Restarting Qtile with os.execv(...)
+2026-07-28 22:02:04,654 WARNING libqtile start.py:start():L92 Starting Qtile 0.36.0 from /usr/lib/python3.14/site-packages
+2026-07-28 22:02:05,040 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🎸" (None) switch to text mode
+2026-07-28 22:02:05,054 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🦁" (None) switch to text mode
+2026-07-28 22:02:05,055 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🚀" (None) switch to text mode
+2026-07-28 22:02:05,055 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "📁" (None) switch to text mode
+2026-07-28 22:02:05,100 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:02:05,100 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:02:05,101 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:02:05,101 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:02:05,101 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:02:26,464 WARNING libqtile lifecycle.py:_atexit():L38 Qtile will now terminate
+2026-07-28 22:02:33,095 WARNING libqtile start.py:start():L92 Starting Qtile 0.36.0 from /usr/lib/python3.14/site-packages
+2026-07-28 22:02:33,475 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "📁" (None) switch to text mode
+2026-07-28 22:02:33,490 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🎸" (None) switch to text mode
+2026-07-28 22:02:33,490 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🦁" (None) switch to text mode
+2026-07-28 22:02:33,490 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🚀" (None) switch to text mode
+2026-07-28 22:02:33,535 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:02:33,535 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:02:33,535 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:02:33,535 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:02:33,535 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:07:10,414 WARNING libqtile core.py:_xpoll():L369 Shutting down due to disconnection from X server
+2026-07-28 22:07:10,431 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/spacer.py", line 31, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,442 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/image.py", line 60, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,446 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,457 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/groupbox.py", line 373, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,459 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,461 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/launchbar.py", line 257, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,463 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,464 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/currentlayout.py", line 117, in draw
+    base._TextBox.draw(self)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,466 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,468 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,470 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,472 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,473 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,475 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/df.py", line 41, in draw
+    base.InLoopPollText.draw(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,477 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/volume.py", line 118, in draw
+    base._TextBox.draw(self)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,480 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,483 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/systray.py", line 218, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,484 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/spacer.py", line 31, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,486 ERROR libqtile loop.py:_handle_exception():L56 Exception in event loop:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/core/manager.py", line 1065, in f
+    self.core.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/core.py", line 928, in flush
+    self.conn.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/xcbq.py", line 664, in flush
+    return self.conn.flush()
+           ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,604 ERROR libqtile base.py:_wrapper():L384 got exception from widget timer
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 382, in _wrapper
+    method(*method_args)
+    ~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 778, in timer_setup
+    update_interval = self.tick()
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 797, in tick
+    self.update(text)
+    ~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 752, in update
+    self.draw()
+    ~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,606 ERROR libqtile loop.py:_handle_exception():L56 Exception in event loop:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/core/manager.py", line 1083, in f
+    self.core.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/core.py", line 928, in flush
+    self.conn.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/xcbq.py", line 664, in flush
+    return self.conn.flush()
+           ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,608 ERROR libqtile base.py:_wrapper():L384 got exception from widget timer
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 382, in _wrapper
+    method(*method_args)
+    ~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 778, in timer_setup
+    update_interval = self.tick()
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 797, in tick
+    self.update(text)
+    ~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 752, in update
+    self.draw()
+    ~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:10,609 ERROR libqtile loop.py:_handle_exception():L56 Exception in event loop:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/core/manager.py", line 1083, in f
+    self.core.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/core.py", line 928, in flush
+    self.conn.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/xcbq.py", line 664, in flush
+    return self.conn.flush()
+           ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:11,001 ERROR libqtile loop.py:_handle_exception():L56 Exception in event loop:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/core/manager.py", line 1083, in f
+    self.core.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/core.py", line 928, in flush
+    self.conn.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/xcbq.py", line 664, in flush
+    return self.conn.flush()
+           ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:07:11,423 WARNING libqtile lifecycle.py:_atexit():L38 Qtile will now terminate
+2026-07-28 22:07:40,830 WARNING libqtile start.py:start():L92 Starting Qtile 0.36.0 from /usr/lib/python3.14/site-packages
+2026-07-28 22:07:41,380 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "📁" (None) switch to text mode
+2026-07-28 22:07:41,404 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🦁" (None) switch to text mode
+2026-07-28 22:07:41,404 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🚀" (None) switch to text mode
+2026-07-28 22:07:41,404 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🎸" (None) switch to text mode
+2026-07-28 22:07:41,447 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:07:41,447 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:07:41,447 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:07:41,447 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:07:41,448 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:11:04,999 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 588, in wrapper
+    return f(*args)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 698, in request_check
+    self._process_error(err)
+    ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 662, in _process_error
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/systray.py", line 224, in draw
+    icon.place(xoffset, yoffset, icon.width, self.icon_size, 0, None)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/window.py", line 905, in place
+    self.paint_borders(bordercolor, borderwidth)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/window.py", line 1208, in paint_borders
+    self.window.paint_borders(self.depth, color, width, self.width, self.height)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/window.py", line 408, in paint_borders
+    self.set_property("_NET_FRAME_EXTENTS", [borderwidth] * 4)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/window.py", line 344, in set_property
+    ).check()
+      ~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 341, in check
+    self.conn.request_check(self.sequence)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 590, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,007 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/spacer.py", line 31, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,012 ERROR libqtile loop.py:_handle_exception():L56 Exception in event loop:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/core/manager.py", line 1065, in f
+    self.core.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/core.py", line 928, in flush
+    self.conn.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/xcbq.py", line 664, in flush
+    return self.conn.flush()
+           ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,018 WARNING libqtile core.py:_xpoll():L369 Shutting down due to disconnection from X server
+2026-07-28 22:11:05,018 ERROR libqtile loop.py:_handle_exception():L56 Exception in event loop:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/core/manager.py", line 1083, in f
+    self.core.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/core.py", line 928, in flush
+    self.conn.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/xcbq.py", line 664, in flush
+    return self.conn.flush()
+           ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,115 ERROR libqtile base.py:_wrapper():L384 got exception from widget timer
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 382, in _wrapper
+    method(*method_args)
+    ~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 778, in timer_setup
+    update_interval = self.tick()
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 797, in tick
+    self.update(text)
+    ~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 752, in update
+    self.draw()
+    ~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,117 ERROR libqtile loop.py:_handle_exception():L56 Exception in event loop:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/core/manager.py", line 1083, in f
+    self.core.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/core.py", line 928, in flush
+    self.conn.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/xcbq.py", line 664, in flush
+    return self.conn.flush()
+           ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,118 ERROR libqtile base.py:_wrapper():L384 got exception from widget timer
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 382, in _wrapper
+    method(*method_args)
+    ~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 778, in timer_setup
+    update_interval = self.tick()
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 797, in tick
+    self.update(text)
+    ~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 752, in update
+    self.draw()
+    ~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,120 ERROR libqtile loop.py:_handle_exception():L56 Exception in event loop:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/core/manager.py", line 1083, in f
+    self.core.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/core.py", line 928, in flush
+    self.conn.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/xcbq.py", line 664, in flush
+    return self.conn.flush()
+           ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,192 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/spacer.py", line 31, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,193 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/image.py", line 60, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,195 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,198 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/groupbox.py", line 373, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,200 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,202 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/launchbar.py", line 257, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,203 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,205 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/currentlayout.py", line 117, in draw
+    base._TextBox.draw(self)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,207 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,208 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,210 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,212 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,213 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,214 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/df.py", line 41, in draw
+    base.InLoopPollText.draw(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,216 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/volume.py", line 118, in draw
+    base._TextBox.draw(self)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,218 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 639, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.

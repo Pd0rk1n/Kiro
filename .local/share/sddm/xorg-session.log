@@ -1,0 +1,48 @@
+libxfce4windowing-Message: 22:18:42.140: Failed to fetch _NET_NUMBER_OF_DESKTOPS; assuming 1
+libxfce4windowing-Message: 22:18:42.140: Failed to get _NET_WORKAREA; using full screen dimensions
+libxfce4windowing-Message: 22:18:42.141: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+libxfce4windowing-Message: 22:18:42.141: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+/usr/bin/iceauth:  creating new authority file /run/user/1000/ICEauthority
+xfce4-session-Message: 22:18:42.145: GNOME compatibility is enabled and gnome-keyring-daemon is found on the system. Skipping gpg/ssh-agent startup.
+discover_other_daemon: 1libxfce4windowing-Message: 22:18:42.354: Failed to fetch _NET_CURRENT_DESKTOP; assuming 0
+
+** (wrapper-2.0:34668): WARNING **: 22:18:43.344: Binding 'XF86AudioLowerVolume' failed!
+
+** (wrapper-2.0:34668): WARNING **: 22:18:43.344: Binding 'XF86AudioRaiseVolume' failed!
+
+** (wrapper-2.0:34668): WARNING **: 22:18:43.344: Binding 'XF86AudioMute' failed!
+
+(wrapper-2.0:34668): xfce4-pulseaudio-plugin-WARNING **: 22:18:43.344: Could not have grabbed volume control keys. Is another volume control application (xfce4-volumed) running?
+
+** (wrapper-2.0:34668): WARNING **: 22:18:43.345: Binding 'XF86AudioPlay' failed!
+
+** (wrapper-2.0:34668): WARNING **: 22:18:43.345: Binding 'XF86AudioStop' failed!
+
+** (wrapper-2.0:34668): WARNING **: 22:18:43.345: Binding 'XF86AudioPrev' failed!
+
+** (wrapper-2.0:34668): WARNING **: 22:18:43.345: Binding 'XF86AudioNext' failed!
+
+(wrapper-2.0:34668): xfce4-pulseaudio-plugin-WARNING **: 22:18:43.345: Could not have grabbed multimedia control keys.
+
+(pamac-tray:34780): Gdk-CRITICAL **: 22:18:44.125: gdk_window_thaw_toplevel_updates: assertion 'window->update_and_descendants_freeze_count > 0' failed
+
+** (xfdesktop:34644): WARNING **: 22:18:44.390: Failed to register the newly set background with AccountsService '/home/pd0rk1n/.config/variety/wallpaper/wallpaper-auto-rotated-991a9f8e7fab8eae83d4a1a6c696cf60.jpg': GDBus.Error:org.freedesktop.DBus.Error.InvalidArgs: No such interface “org.freedesktop.DisplayManager.AccountsService”
+Validating the theme failed: the variable 'sa' in `element selected { background-color: var(sa);}` failed to resolve.
+WARNING: 2026-07-28 22:19:04,124: create_menu() 'Variety Slideshow is not installed. This is an optional extension adding pan-and-zoom slideshows to Variety: see https://github.com/peterlevi/variety-slideshow for details'
+
+(xfdesktop:34644): GLib-GObject-CRITICAL **: 22:19:09.938: g_object_unref: assertion 'G_IS_OBJECT (object)' failed
+
+(xfdesktop:34644): GLib-GIO-CRITICAL **: 22:19:09.938: g_file_query_file_type: assertion 'G_IS_FILE(file)' failed
+
+(xfdesktop:34644): GLib-GIO-CRITICAL **: 22:19:09.938: g_file_monitor_file: assertion 'G_IS_FILE (file)' failed
+
+(xfdesktop:34644): GLib-GObject-CRITICAL **: 22:19:09.938: invalid (NULL) pointer instance
+
+(xfdesktop:34644): GLib-GObject-CRITICAL **: 22:19:09.938: g_signal_connect_data: assertion 'G_TYPE_CHECK_INSTANCE (instance)' failed
+
+(xfdesktop:34644): GLib-GObject-CRITICAL **: 22:19:09.938: g_object_unref: assertion 'G_IS_OBJECT (object)' failed
+
+** (xfdesktop:34644): WARNING **: 22:19:10.262: Failed to register the newly set background with AccountsService '/home/pd0rk1n/.config/variety/wallpaper/wallpaper-auto-rotated-600c23fdc18058b8be31e82a96cb00e0.jpg': GDBus.Error:org.freedesktop.DBus.Error.InvalidArgs: No such interface “org.freedesktop.DisplayManager.AccountsService”
+** Message: 22:19:13.984: updates_checker.vala:59: check updates
+
+(xfce4-session:34536): GLib-WARNING **: 22:20:01.649: ../glib/glib/gmain.c:6180: waitpid(pid:39535) failed: No child processes (10). See documentation of g_child_watch_source_new() for possible causes.

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/pd0rk1n/DATA/main/fstab" added="2026-07-29T01:29:44.964051Z" modified="2026-07-29T01:29:55.015316Z" visited="2026-07-29T01:29:44.964051Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2026-07-29T01:29:44.964052Z" count="1"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-07-29T01:29:55.015315Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///run/media/pd0rk1n/dad7098b-c06b-4a9d-a898-320c645d3117/home/pd0rk1n/.config/qtile/scripts/autostart.sh" added="2026-07-29T01:29:56.227883Z" modified="2026-07-29T01:29:56.227886Z" visited="2026-07-29T01:29:56.227884Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-shellscript"/>
+        <bookmark:applications>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-07-29T01:29:56.227885Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/.config/qtile/config.py" added="2026-07-29T01:29:57.323131Z" modified="2026-07-29T01:29:57.323135Z" visited="2026-07-29T01:29:57.323132Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-python"/>
+        <bookmark:applications>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-07-29T01:29:57.323133Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/.config/qtile/sxhkd/sxhkdrc" added="2026-07-29T01:29:58.939441Z" modified="2026-07-29T02:19:59.097497Z" visited="2026-07-29T01:29:58.939442Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-07-29T02:19:59.097496Z" count="3"/>
+          <bookmark:application name="Thunar" exec="&apos;thunar %u&apos;" modified="2026-07-29T02:17:12.851581Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/DATA/Kiro/zip/.ssh.zip" added="2026-07-29T01:30:32.345656Z" modified="2026-07-29T01:30:33.949276Z" visited="2026-07-29T01:30:32.345656Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/zip"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2026-07-29T01:30:32.345657Z" count="1"/>
+          <bookmark:application name="File Roller" exec="&apos;file-roller&apos;" modified="2026-07-29T01:30:33.949275Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/DATA/Kiro/Fixes/BraveUnlock.txt" added="2026-07-29T01:32:33.906542Z" modified="2026-07-29T01:32:51.973038Z" visited="2026-07-29T01:32:33.906543Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2026-07-29T01:32:33.906543Z" count="1"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-07-29T01:32:51.973036Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/DATA/Kiro/Internet%20Harding/multi_os_network_hardening_guide-v2.pdf" added="2026-07-29T02:03:08.202288Z" modified="2026-07-29T02:03:08.202291Z" visited="2026-07-29T02:03:08.202289Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="Document Viewer" exec="&apos;org.gnome.Evince %u&apos;" modified="2026-07-29T02:03:08.202290Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///etc/fstab" added="2026-07-29T02:08:03.929141Z" modified="2026-07-29T02:20:00.605955Z" visited="2026-07-29T02:08:03.929142Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;thunar %u&apos;" modified="2026-07-29T02:08:03.929142Z" count="1"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-07-29T02:20:00.605954Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/Videos" added="2026-07-29T02:13:35.155472Z" modified="2026-07-29T02:13:35.163848Z" visited="2026-07-29T02:13:35.155473Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="inode/directory"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gtk" exec="&apos;xdg-desktop-portal-gtk %u&apos;" modified="2026-07-29T02:13:35.163847Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/DATA/Kiro/Pictures/.face" added="2026-07-29T02:19:55.386404Z" modified="2026-07-29T02:19:55.386406Z" visited="2026-07-29T02:19:55.386404Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2026-07-29T02:19:55.386405Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/DATA/Kiro/Pictures/me.png" added="2026-07-29T02:19:55.386415Z" modified="2026-07-29T02:19:55.386416Z" visited="2026-07-29T02:19:55.386415Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2026-07-29T02:19:55.386416Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/DATA/Kiro/Pictures/face.ico" added="2026-07-29T02:19:55.386420Z" modified="2026-07-29T02:19:55.386421Z" visited="2026-07-29T02:19:55.386420Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/vnd.microsoft.icon"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2026-07-29T02:19:55.386421Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/DATA/Kiro/Pictures/face.png" added="2026-07-29T02:19:55.386428Z" modified="2026-07-29T02:19:55.386430Z" visited="2026-07-29T02:19:55.386428Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2026-07-29T02:19:55.386428Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/pd0rk1n/DATA/Kiro/Pictures/mkv2mp4.sh" added="2026-07-29T02:19:55.386436Z" modified="2026-07-29T02:19:57.903649Z" visited="2026-07-29T02:19:55.386436Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-shellscript"/>
+        <bookmark:applications>
+          <bookmark:application name="Thunar" exec="&apos;Thunar %u&apos;" modified="2026-07-29T02:19:55.386437Z" count="1"/>
+          <bookmark:application name="Sublime Text" exec="&apos;sublime_text %u&apos;" modified="2026-07-29T02:19:57.903647Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

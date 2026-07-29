@@ -1,0 +1,124 @@
+2026-07-28 22:11:05,219 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/systray.py", line 218, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,221 ERROR libqtile bar.py:_actual_draw():L695 Widget failed to draw
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/site-packages/libqtile/bar.py", line 693, in _actual_draw
+    i.draw()
+    ~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/spacer.py", line 31, in draw
+    self.draw_at_default_position()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/widget/base.py", line 306, in draw_at_default_position
+    self.drawer.draw(
+    ~~~~~~~~~~~~~~~~^
+        offsetx=self.offsetx, offsety=self.offsety, width=self.width, height=self.height
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/base/drawer.py", line 173, in draw
+    self._draw(
+    ~~~~~~~~~~^
+        offsetx=offsetx,
+        ^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        src_y=src_y,
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/drawer.py", line 151, in _draw
+    self.conn.conn.core.CopyArea(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._pixmap,
+        ^^^^^^^^^^^^^
+    ...<7 lines>...
+        self.height if height is None else height,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/site-packages/xcffib/xproto.py", line 3152, in CopyArea
+    return self.send_request(62, buf, is_checked=is_checked)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 393, in send_request
+    seq = self.conn.send_request(flags, xcb_parts + 2, xcb_req)
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,222 ERROR libqtile loop.py:_handle_exception():L56 Exception in event loop:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/site-packages/libqtile/core/manager.py", line 1065, in f
+    self.core.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/core.py", line 928, in flush
+    self.conn.flush()
+    ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/libqtile/backend/x11/xcbq.py", line 664, in flush
+    return self.conn.flush()
+           ~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 586, in wrapper
+    self.invalid()
+    ~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/site-packages/xcffib/__init__.py", line 576, in invalid
+    raise ConnectionException(err)
+xcffib.ConnectionException: xcb connection errors because of socket, pipe and other stream errors.
+2026-07-28 22:11:05,994 WARNING libqtile lifecycle.py:_atexit():L38 Qtile will now terminate
+2026-07-28 22:11:38,283 WARNING libqtile start.py:start():L92 Starting Qtile 0.36.0 from /usr/lib/python3.14/site-packages
+2026-07-28 22:11:38,840 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🚀" (None) switch to text mode
+2026-07-28 22:11:38,863 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🦁" (None) switch to text mode
+2026-07-28 22:11:38,864 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "📁" (None) switch to text mode
+2026-07-28 22:11:38,864 WARNING libqtile launchbar.py:setup_images():L119 No icon found for application "🎸" (None) switch to text mode
+2026-07-28 22:11:38,912 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:11:38,912 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:11:38,912 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:11:38,912 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:11:38,912 WARNING libqtile sleep.py:want_resume():L58 dbus-fast must be installed to listen to resume signals
+2026-07-28 22:18:31,119 WARNING libqtile lifecycle.py:_atexit():L38 Qtile will now terminate
